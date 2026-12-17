@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> e5cc80cf508b09776236839797276f8293a7997f
+::: {align="center"}
 # 🗺️ Smart Campus Navigation System
 
 ### A C++ Data Structures & Algorithms Project
@@ -9,17 +6,14 @@
 Navigate a connected network of places, discover routes, and find nearby
 facilities using classic graph algorithms.
 
-<<<<<<< HEAD
-=======
+`<br>`{=html}
 
-
->>>>>>> e5cc80cf508b09776236839797276f8293a7997f
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus)
 ![Focus](https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-7c3aed?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Project-Academic%20Project-16a34a?style=for-the-badge)
+:::
 
-
----
+------------------------------------------------------------------------
 
 ## ✨ Overview
 
@@ -36,79 +30,73 @@ practical, real-world navigation problem.
 
 ## 🚀 Features
 
-- **Place Management** --- add, deactivate, and identify locations.
-- **Road Management** --- create and remove roads with distance
-  values.
-- **Graph Visualization** --- display locations and their connected
-  roads.
-- **Fewest-Stops Route** --- use Breadth-First Search (BFS) to find a
-  route with the minimum number of roads.
-- **Shortest-Distance Route** --- use Dijkstra's algorithm to find a
-  route with the minimum total distance.
-- **Depth-First Search** --- explore connected locations using
-  recursive and iterative DFS.
-- **Connectivity Checking** --- determine whether one location can
-  reach another.
-- **Unreachable Places** --- list active locations that cannot be
-  reached from a selected starting point.
-- **Facility Sorting** --- arrange facilities by distance.
-- **Distance Filtering** --- use binary search to find the last
-  facility within a given distance limit.
+-   **Place Management** --- add, deactivate, and identify locations.
+-   **Road Management** --- create and remove roads with distance
+    values.
+-   **Graph Visualization** --- display locations and their connected
+    roads.
+-   **Fewest-Stops Route** --- use Breadth-First Search (BFS) to find a
+    route with the minimum number of roads.
+-   **Shortest-Distance Route** --- use Dijkstra's algorithm to find a
+    route with the minimum total distance.
+-   **Depth-First Search** --- explore connected locations using
+    recursive and iterative DFS.
+-   **Connectivity Checking** --- determine whether one location can
+    reach another.
+-   **Unreachable Places** --- list active locations that cannot be
+    reached from a selected starting point.
+-   **Facility Sorting** --- arrange facilities by distance.
+-   **Distance Filtering** --- use binary search to find the last
+    facility within a given distance limit.
 
 ## 🧠 Data Structures & Algorithms
 
----
+  -----------------------------------------------------------------------
+  Concept                             Where it is used
+  ----------------------------------- -----------------------------------
+  Graph (Adjacency List)              Represents locations and roads
 
-Concept Where it is used
+  Dynamic Arrays                      Stores places and adjacency lists
 
----
+  Singly Linked Lists                 Stores roads connected to each
+                                      place
 
-Graph (Adjacency List) Represents locations and roads
+  Queue                               Supports BFS traversal
 
-Dynamic Arrays Stores places and adjacency lists
+  Stack                               Supports DFS and route
+                                      reconstruction
 
-Singly Linked Lists Stores roads connected to each
-place
+  Priority Queue / Min-Heap           Selects the closest unprocessed
+                                      location in Dijkstra
 
-Queue Supports BFS traversal
+  Parent Array                        Reconstructs the selected route
 
-Stack Supports DFS and route
-reconstruction
+  Merge Sort                          Sorts larger facility lists
 
-Priority Queue / Min-Heap Selects the closest unprocessed
-location in Dijkstra
+  Insertion Sort                      Sorts smaller facility lists
 
-Parent Array Reconstructs the selected route
+  Bubble Sort                         Additional sorting implementation
 
-Merge Sort Sorts larger facility lists
-
-Insertion Sort Sorts smaller facility lists
-
-Bubble Sort Additional sorting implementation
-
-Binary Search Filters facilities by maximum
-distance
-
----
+  Binary Search                       Filters facilities by maximum
+                                      distance
+  -----------------------------------------------------------------------
 
 ## 🧭 How the Navigation Works
 
 The map is represented as an **undirected weighted graph**:
 
-- Each place has a unique ID.
-- Each road connects two places.
-- Each road stores a distance.
-- Since roads are undirected, a connection between `A` and `B` is
-  stored in both adjacency lists.
+-   Each place has a unique ID.
+-   Each road connects two places.
+-   Each road stores a distance.
+-   Since roads are undirected, a connection between `A` and `B` is
+    stored in both adjacency lists.
 
 ### Choosing the right algorithm
 
-Algorithm Purpose What it minimizes
-
----
-
-BFS Find a route with fewer stops Number of roads (edges)
-Dijkstra Find the shortest-distance route Total distance
+  Algorithm   Purpose                            What it minimizes
+  ----------- ---------------------------------- -------------------------
+  BFS         Find a route with fewer stops      Number of roads (edges)
+  Dijkstra    Find the shortest-distance route   Total distance
 
 > **Note:** BFS does not minimize metres when road lengths differ.
 > Dijkstra is used for minimum total distance and requires non-negative
@@ -119,63 +107,61 @@ Dijkstra Find the shortest-distance route Total distance
 The project is organized into separate header files so that data
 representation and algorithms remain easier to understand and maintain.
 
-```text
-Dsa/
+``` text
+DSA-Project/
 │
-├── include/
-│   ├── Place.h          # Place, Edge, and User structures
-│   ├── LinkedList.h     # Linked list used for adjacency lists
-│   ├── Graph.h          # Graph representation and road management
-│   ├── stack.h          # Custom stack
-│   ├── queue.h          # Custom queue and min-heap priority queue
-│   ├── algorithm.h      # Traversal, routing, sorting, and searching
-│   └── DataLoader.h     # Loads places.txt and roads.txt
-├── test/test_stage.cpp  # Small test program
-├── demo_load.cpp        # Program entry point
-├── places.txt           # 200 places
-├── roads.txt            # Roads between places
-├── index.html           # Web visualizer
-└── README.md
+├── Place.h          # Place, Edge, and User structures
+├── LinkedList.h     # Linked list used for adjacency lists
+├── Graph.h          # Graph representation and road management
+├── Stack.h          # Custom stack implementation
+├── algorithm.h      # Traversal, routing, sorting, and searching
+│
+├── main.cpp         # Program entry point
+└── README.md         # Project documentation
 ```
 
-_Update this tree if your repository uses different filenames or
-folders._
+*Update this tree if your repository uses different filenames or
+folders.*
 
 ## ⚙️ Getting Started
 
 ### Requirements
 
-- A C++ compiler (G++, Clang, or MSVC)
-- A code editor or IDE
-- C++11 or later
+-   A C++ compiler (G++, Clang, or MSVC)
+-   A code editor or IDE
+-   C++11 or later
 
 ### Compile
 
-Compile from the `Dsa` folder:
+If your `main.cpp` includes the project headers and all files are in the
+same directory, compile with:
 
-```bash
-g++ -std=c++11 -Iinclude demo_load.cpp -o navigation
+``` bash
+g++ -std=c++11 main.cpp -o navigation
 ```
 
 ### Run
 
 **Windows PowerShell:**
 
-```powershell
+``` powershell
 .\navigation.exe
 ```
 
 **Linux / macOS:**
 
-```bash
+``` bash
 ./navigation
 ```
+
+If your project uses multiple `.cpp` files, include them in the compile
+command as well.
 
 ## 📌 Example Graph
 
 A simple example of the graph structure:
 
-```text
+``` text
        200m          300m
  Home ------ Market ------ Bank
    \                       /
@@ -184,8 +170,8 @@ A simple example of the graph structure:
 
 Possible routes from **Home** to **Bank**:
 
-- Direct route: 900m
-- Through Market: 200m + 300m = 500m
+-   Direct route: 900m
+-   Through Market: 200m + 300m = 500m
 
 **BFS** may choose the direct route because it uses one road.\
 **Dijkstra** chooses the route through Market because its total distance
@@ -195,40 +181,33 @@ is only 500m.
 
 Through this project, the following concepts are practiced:
 
-- Representing real-world networks using graphs.
-- Implementing adjacency lists with linked lists.
-- Understanding BFS and DFS traversal.
-- Comparing minimum-edge routes with minimum-weight routes.
-- Applying Dijkstra's shortest-path algorithm.
-- Reconstructing paths using parent arrays and stacks.
-- Implementing sorting and binary-search techniques.
-- Managing dynamically allocated memory in C++.
+-   Representing real-world networks using graphs.
+-   Implementing adjacency lists with linked lists.
+-   Understanding BFS and DFS traversal.
+-   Comparing minimum-edge routes with minimum-weight routes.
+-   Applying Dijkstra's shortest-path algorithm.
+-   Reconstructing paths using parent arrays and stacks.
+-   Implementing sorting and binary-search techniques.
+-   Managing dynamically allocated memory in C++.
 
 ## 🔮 Future Improvements
 
-- Add a graphical map interface.
-- Support route preferences such as accessible or closed roads.
-- Add facility categories and nearest-facility recommendations.
-- Improve input validation and error handling.
-- Add automated test cases for graph operations and algorithms.
+-   Add a graphical map interface.
+-   Support route preferences such as accessible or closed roads.
+-   Add facility categories and nearest-facility recommendations.
+-   Improve input validation and error handling.
+-   Add automated test cases for graph operations and algorithms.
 
 ## 👨‍💻 Author
 
 **Abdullah Alam Ansari**\
-**Eihaab Ahmed Rashid**\
-BS Computer Science Students
+BS Computer Science Student
 
----
+------------------------------------------------------------------------
 
-<<<<<<< HEAD
-=======
-
->>>>>>> e5cc80cf508b09776236839797276f8293a7997f
+::: {align="center"}
 ### Built with C++ • Powered by Data Structures & Algorithms
 
 ⭐ If you find this project interesting, consider giving the repository
 a star!
-<<<<<<< HEAD
-=======
-
->>>>>>> e5cc80cf508b09776236839797276f8293a7997f
+:::
